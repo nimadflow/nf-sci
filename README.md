@@ -36,7 +36,6 @@ Most request SHA fields are checked for **format**, not against referenced evide
 - [Receipt comparison and attribution](EVIDENCE.md)
 - [Prior art and regulatory context](docs/SOURCES_AND_REGULATORY_NOTES.md)
 - [Video: evidence-review walkthrough](media/evidence-review-walkthrough.mp4) — edited, silent document walkthrough; see [editing notes](media/VIDEO_NOTES.md)
-- [한국어 업로드 순서·배포 전략](START_HERE_KO.md)
 - [License status](LICENSE_STATUS.md)
 
 ## Useful feedback
